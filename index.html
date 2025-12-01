@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="First4You Management Services Ltd - Specialist 24hr Supported Living for Mental Health, Learning Disabilities and Dual Diagnosis in London">
+    <meta name="keywords"
+        content="supported living, mental health support, learning disabilities, dual diagnosis, London care services">
+    <title>First4You Management Services Ltd - Home</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body class="fade-in">
+    <!-- Header -->
+    <header class="modern-header">
+        <div class="header-container">
+            <div class="logo-wrapper">
+                <div class="logo-icon">
+                    <i class="fas fa-heart-pulse"></i>
+                </div>
+                <div class="logo-text">
+                    <span class="logo-main">First4You</span>
+                    <span class="logo-sub">Management Services</span>
+                </div>
+            </div>
+
+            <nav class="main-nav" id="mainNav">
+                <ul class="nav-links">
+                    <li><a href="index.html" class="nav-link active">
+                            <i class="fas fa-home"></i>
+                            <span>Home</span>
+                        </a></li>
+                    <li><a href="services.html" class="nav-link">
+                            <i class="fas fa-hands-helping"></i>
+                            <span>Services</span>
+                        </a></li>
+                    <li><a href="about.html" class="nav-link">
+                            <i class="fas fa-info-circle"></i>
+                            <span>About</span>
+                        </a></li>
+                    <li><a href="contact.html" class="nav-link">
+                            <i class="fas fa-envelope"></i>
+                            <span>Contact</span>
+                        </a></li>
+                    <li><a href="careers.html" class="nav-link">
+                            <i class="fas fa-briefcase"></i>
+                            <span>Careers</span>
+                        </a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="tel:+447931342214" class="contact-btn">
+                    <i class="fas fa-phone-alt"></i>
+                    <span>Call Now</span>
+                </a>
+                <button class="menu-toggle" onclick="toggleMenu()" aria-label="Toggle menu">
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                    <span class="hamburger-line"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-modern">
+        <div class="hero-overlay"></div>
+        <div class="hero-bg-image"
+            style="background-image: url('https://images.unsplash.com/photo-1576765608535-5f04d1e3f289?w=1920&q=80');">
+        </div>
+        <div class="floating-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content-left">
+                    <div class="hero-badge">
+                        <i class="fas fa-certificate"></i>
+                        <span>CQC Regulated Care Provider</span>
+                    </div>
+                    <h1 class="hero-heading">
+                        <span class="heading-emphasis">Compassionate</span>
+                        <span class="heading-main">Care That</span>
+                        <span class="heading-gradient">Transforms Lives</span>
+                    </h1>
+                    <p class="hero-description">
+                        Providing specialist 24/7 supported living services across London for individuals with Mental
+                        Health conditions, Learning Disabilities, and Dual Diagnosis.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="services.html" class="btn-hero-primary">
+                            <span>Our Services</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <a href="contact.html" class="btn-hero-secondary">
+                            <i class="fas fa-phone-alt"></i>
+                            <span>+44 7931 342214</span>
+                        </a>
+                    </div>
+                    <div class="hero-trust">
+                        <div class="trust-badge">
+                            <i class="fas fa-check-circle"></i>
+                            <span>CQC Regulated</span>
+                        </div>
+                        <div class="trust-badge">
+                            <i class="fas fa-shield-alt"></i>
+                            <span>Fully Insured</span>
+                        </div>
+                        <div class="trust-badge">
+                            <i class="fas fa-award"></i>
+                            <span>10+ Years</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-content-right">
+                    <div class="hero-stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-icon-wrapper">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="stat-info">
+                                <div class="stat-value" data-target="24">0</div>
+                                <div class="stat-text">Hour Care Support</div>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon-wrapper">
+                                <i class="fas fa-users"></i>
+                            </div>
+                            <div class="stat-info">
+                                <div class="stat-value" data-target="100">0</div>
+                                <div class="stat-text">% Dedicated Team</div>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon-wrapper">
+                                <i class="fas fa-home"></i>
+                            </div>
+                            <div class="stat-info">
+                                <div class="stat-value" data-target="50">0</div>
+                                <div class="stat-text">+ Clients Served</div>
+                            </div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon-wrapper">
+                                <i class="fas fa-heart"></i>
+                            </div>
+                            <div class="stat-info">
+                                <div class="stat-value" data-target="10">0</div>
+                                <div class="stat-text">Years Experience</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hero-image-card">
+                        <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=600&q=80" alt="Care Team">
+                        <div class="image-overlay-badge">
+                            <i class="fas fa-star"></i>
+                            <div>
+                                <strong>Award Winning</strong>
+                                <span>Excellence in Care</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-modern">
+        <div class="container">
+            <div class="about-layout">
+                <!-- Left Side: Content -->
+                <div class="about-content-area scroll-reveal">
+                    <span class="about-label">About Us</span>
+                    <h2 class="about-title">
+                        Transforming Lives Through <span class="title-highlight">Compassionate Care</span>
+                    </h2>
+                    <p class="about-description">
+                        First4You Management Services is a leading independent care provider in London, specializing in
+                        24/7 supported living for individuals with Mental Health conditions, Learning Disabilities, and
+                        Dual Diagnosis.
+                    </p>
+
+                    <ul class="about-list">
+                        <li>CQC regulated services maintaining highest quality standards</li>
+                        <li>Experienced team with over 10 years of specialized care</li>
+                        <li>Person-centered approach tailored to individual needs</li>
+                        <li>Safe, supportive environments promoting independence</li>
+                        <li>24/7 professional support and dedicated care team</li>
+                    </ul>
+
+                    <a href="about.html" class="btn-about-modern">
+                        <span>Learn More About Us</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Right Side: Visual Elements -->
+                <div class="about-visual-area scroll-reveal">
+                    <div class="about-image-simple">
+                        <img src="https://images.unsplash.com/photo-1582213782179-e0d53f98f2ca?w=700&q=80"
+                            alt="Care Support">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Overview -->
+    <section class="services-modern">
+        <div class="container">
+            <div class="section-header-modern text-center">
+                <div class="section-label">
+                    <span class="label-icon">●</span>
+                    <span>Our Services</span>
+                </div>
+                <h2>Comprehensive Care <span class="gradient-text">Solutions</span></h2>
+                <p class="section-description">Expert support tailored to meet diverse individual needs with compassion
+                    and professionalism</p>
+            </div>
+
+            <div class="services-grid-modern">
+                <div class="service-card-modern scroll-reveal" style="animation-delay: 0.1s">
+                    <div class="service-icon-modern">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>24/7 Supported Accommodation</h3>
+                    <p>Round-the-clock residential support in safe, comfortable environments</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Mental Health Support</li>
+                        <li><i class="fas fa-check"></i> Learning Disabilities Care</li>
+                        <li><i class="fas fa-check"></i> Dual Diagnosis Services</li>
+                        <li><i class="fas fa-check"></i> On-Call Manager Available</li>
+                    </ul>
+                    <div class="service-link">
+                        <a href="services.html">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="service-card-modern featured scroll-reveal" style="animation-delay: 0.2s">
+                    <div class="featured-badge">Most Popular</div>
+                    <div class="service-icon-modern">
+                        <i class="fas fa-hands-helping"></i>
+                    </div>
+                    <h3>Personalized Support Plans</h3>
+                    <p>Individual care packages designed around your unique needs and goals</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Individual Care Plans</li>
+                        <li><i class="fas fa-check"></i> Life Skills Development</li>
+                        <li><i class="fas fa-check"></i> Community Integration</li>
+                        <li><i class="fas fa-check"></i> Health & Wellbeing Support</li>
+                    </ul>
+                    <div class="service-link">
+                        <a href="services.html">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <div class="service-card-modern scroll-reveal" style="animation-delay: 0.3s">
+                    <div class="service-icon-modern">
+                        <i class="fas fa-user-md"></i>
+                    </div>
+                    <h3>Professional Care Team</h3>
+                    <p>Highly trained, experienced professionals dedicated to quality care</p>
+                    <ul class="service-features">
+                        <li><i class="fas fa-check"></i> Qualified Staff</li>
+                        <li><i class="fas fa-check"></i> Continuous Training</li>
+                        <li><i class="fas fa-check"></i> CQC Compliance</li>
+                        <li><i class="fas fa-check"></i> Quality Assurance</li>
+                    </ul>
+                    <div class="service-link">
+                        <a href="services.html">Learn More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Client Types -->
+    <section class="specialties-modern">
+        <div class="container">
+            <div class="section-header-modern text-center">
+                <div class="section-label">
+                    <span class="label-icon">●</span>
+                    <span>Areas of Expertise</span>
+                </div>
+                <h2>We Support Individuals With <span class="gradient-text">Diverse Needs</span></h2>
+                <p class="section-description">Subject to assessment, we provide specialized care for a range of
+                    conditions</p>
+            </div>
+
+            <div class="specialties-grid">
+                <div class="specialty-card scroll-reveal">
+                    <div class="specialty-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h4>Mental Health</h4>
+                    <p>Comprehensive support for various mental health conditions</p>
+                </div>
+                <div class="specialty-card scroll-reveal">
+                    <div class="specialty-icon">
+                        <i class="fas fa-puzzle-piece"></i>
+                    </div>
+                    <h4>Autistic Spectrum</h4>
+                    <p>Autism-informed care approaches</p>
+                </div>
+                <div class="specialty-card scroll-reveal">
+                    <div class="specialty-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h4>Learning Disabilities</h4>
+                    <p>Developmental support and guidance</p>
+                </div>
+                <div class="specialty-card scroll-reveal">
+                    <div class="specialty-icon">
+                        <i class="fas fa-hand-holding-heart"></i>
+                    </div>
+                    <h4>Challenging Behaviour</h4>
+                    <p>Expert behavioral management</p>
+                </div>
+                <div class="specialty-card scroll-reveal">
+                    <div class="specialty-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h4>Communication Needs</h4>
+                    <p>Tailored communication strategies</p>
+                </div>
+                <div class="specialty-card scroll-reveal">
+                    <div class="specialty-icon">
+                        <i class="fas fa-stethoscope"></i>
+                    </div>
+                    <h4>Dual Diagnosis</h4>
+                    <p>Integrated care for complex needs</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-modern">
+        <div class="cta-overlay"></div>
+        <div class="container">
+            <div class="cta-content-modern">
+                <div class="cta-text">
+                    <h2>Ready to Start Your Journey <span class="gradient-text">With Us?</span></h2>
+                    <p>Contact us today to discuss how we can provide the support and care you or your loved ones
+                        deserve</p>
+                </div>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn-modern btn-light-modern">
+                        <i class="fas fa-phone-alt"></i>
+                        <span>Contact Us Today</span>
+                    </a>
+                    <a href="careers.html" class="btn-modern btn-outline-light">
+                        <i class="fas fa-briefcase"></i>
+                        <span>Join Our Team</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>First4You Management Services Ltd</h3>
+                    <p>Specialist care provider delivering high-quality supported living services for mental health,
+                        learning disabilities, and dual diagnosis across London.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Our Services</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Getting In Touch</a></li>
+                        <li><a href="careers.html">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Information</h3>
+                    <p>Flat 15 48 Church Street<br>London<br>City Of London</p>
+                    <p>Tel: +44 7931 342214<br>Tel: +44 7351 047426</p>
+                    <p>Email: support@first4youmanagementservice.co.uk<br>
+                        Email: first4youmanagementservices@mail.com</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 First4You Management Services Ltd. All rights reserved. Founded by Ahad Mughal.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile Menu Toggle
+        function toggleMenu() {
+            const nav = document.getElementById('mainNav');
+            const toggle = document.querySelector('.menu-toggle');
+            nav.classList.toggle('active');
+            toggle.classList.toggle('active');
+            document.body.style.overflow = nav.classList.contains('active') ? 'hidden' : '';
+        }
+
+        // Close menu when clicking outside or on a link
+        document.addEventListener('click', function (event) {
+            const nav = document.getElementById('mainNav');
+            const toggle = document.querySelector('.menu-toggle');
+
+            if (!nav.contains(event.target) && !toggle.contains(event.target)) {
+                nav.classList.remove('active');
+                toggle.classList.remove('active');
+                document.body.style.overflow = '';
+            }
+        });
+
+        // Close menu when clicking a nav link
+        document.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                const nav = document.getElementById('mainNav');
+                const toggle = document.querySelector('.menu-toggle');
+                nav.classList.remove('active');
+                toggle.classList.remove('active');
+                document.body.style.overflow = '';
+            });
+        });
+
+        // Header scroll effect
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('.modern-header');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Animated Counter
+        function animateCounter(element) {
+            const target = parseInt(element.getAttribute('data-target'));
+            const duration = 2000;
+            const step = target / (duration / 16);
+            let current = 0;
+
+            const timer = setInterval(() => {
+                current += step;
+                if (current >= target) {
+                    element.textContent = target;
+                    clearInterval(timer);
+                } else {
+                    element.textContent = Math.floor(current);
+                }
+            }, 16);
+        }
+
+        // Intersection Observer for scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+
+                    // Animate counters when they come into view
+                    if (entry.target.classList.contains('stat-number') || entry.target.classList.contains('stat-value')) {
+                        animateCounter(entry.target);
+                    }
+                }
+            });
+        }, observerOptions);
+
+        // Initialize on page load
+        document.addEventListener('DOMContentLoaded', () => {
+            // Observe scroll-reveal elements
+            document.querySelectorAll('.scroll-reveal').forEach(el => observer.observe(el));
+            document.querySelectorAll('.stat-number, .stat-value').forEach(el => observer.observe(el));
+
+            // Add parallax effect to hero
+            window.addEventListener('scroll', () => {
+                const scrolled = window.pageYOffset;
+                const heroImage = document.querySelector('.hero-bg-image');
+                if (heroImage) {
+                    heroImage.style.transform = `translateY(${scrolled * 0.5}px)`;
+                }
+            });
+
+            // Set active navigation link
+            const currentPage = window.location.pathname.split('/').pop() || 'index.html';
+            document.querySelectorAll('.nav-link').forEach(link => {
+                if (link.getAttribute('href') === currentPage) {
+                    link.classList.add('active');
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
